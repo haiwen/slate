@@ -44,6 +44,19 @@ export interface GeneralTransforms {
    * Transform the editor by an operation.
    */
   transform: (editor: Editor, op: Operation) => void
+  /**
+   * Compatibility wrapper for Seafile's `sdoc-server`, delegating to `transform`.
+   */
+  applyToDraft: (editor: Editor, selection: Selection, op: Operation) => void
+}
+
+export const applyToDraft = (
+  editor: Editor,
+  selection: Selection,
+  op: Operation
+): void => {
+  editor.selection = selection
+  GeneralTransforms.transform(editor, op)
 }
 
 // eslint-disable-next-line no-redeclare
@@ -437,4 +450,6 @@ export const GeneralTransforms: GeneralTransforms = {
       }
     }
   },
+
+  applyToDraft,
 }
