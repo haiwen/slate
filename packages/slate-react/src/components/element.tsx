@@ -23,6 +23,7 @@ import {
 
 import Text from './text'
 import { useDecorations } from '../hooks/use-decorations'
+import { Cursors } from '../cursor'
 
 const findSiblingDirection = (siblings: Iterable<Node>) => {
   for (const sibling of siblings) {
@@ -73,6 +74,7 @@ const Element = (props: {
   renderPlaceholder: (props: RenderPlaceholderProps) => React.JSX.Element
   renderText?: (props: RenderTextProps) => React.JSX.Element
   renderLeaf?: (props: RenderLeafProps) => React.JSX.Element
+  cursors?: Cursors
 }) => {
   const {
     decorations: parentDecorations,
@@ -82,6 +84,7 @@ const Element = (props: {
     renderPlaceholder,
     renderLeaf,
     renderText,
+    cursors,
   } = props
   const editor = useSlateStatic()
   const readOnly = useReadOnly()
@@ -129,6 +132,7 @@ const Element = (props: {
     renderPlaceholder,
     renderLeaf,
     renderText,
+    cursors,
   })
 
   // Attributes that the developer must mix into the element in their
@@ -209,7 +213,8 @@ const MemoizedElement = React.memo(Element, (prev, next) => {
     prev.renderText === next.renderText &&
     prev.renderLeaf === next.renderLeaf &&
     prev.renderPlaceholder === next.renderPlaceholder &&
-    isElementDecorationsEqual(prev.decorations, next.decorations)
+    isElementDecorationsEqual(prev.decorations, next.decorations) &&
+    prev.cursors === next.cursors
   )
 })
 

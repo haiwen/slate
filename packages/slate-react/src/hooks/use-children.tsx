@@ -1,5 +1,13 @@
 import React, { useCallback, useRef } from 'react'
-import { Ancestor, Editor, Element, DecoratedRange, Text, Node } from '@seafile/slate'
+import {
+  Ancestor,
+  Editor,
+  Element,
+  DecoratedRange,
+  Path,
+  Text,
+  Node,
+} from '@seafile/slate'
 import { Key, isElementDecorationsEqual } from '@seafile/slate-dom'
 import {
   RenderChunkProps,
@@ -22,6 +30,8 @@ import { useSlateStatic } from './use-slate-static'
 import { getChunkTreeForNode } from '../chunking'
 import ChunkTree from '../components/chunk-tree'
 import { ElementContext } from './use-element'
+import { Cursors } from '../cursor'
+import { decorateCursors, hasCursors } from '../utils/cusors'
 
 /**
  * Children.
@@ -35,6 +45,7 @@ const useChildren = (props: {
   renderPlaceholder: (props: RenderPlaceholderProps) => React.JSX.Element
   renderText?: (props: RenderTextProps) => React.JSX.Element
   renderLeaf?: (props: RenderLeafProps) => React.JSX.Element
+  cursors?: Cursors
 }) => {
   const {
     decorations,
@@ -44,9 +55,13 @@ const useChildren = (props: {
     renderPlaceholder,
     renderText,
     renderLeaf,
+    cursors,
   } = props
   const editor = useSlateStatic()
   IS_NODE_MAP_DIRTY.set(editor as ReactEditor, false)
+
+  const pathRef = useRef<Path | null>(null)
+  pathRef.current = cursors?.length ? ReactEditor.findPath(editor, node) : null
 
   const isBlock = Node.isElement(node) && !editor.isInline(node)
   const isLeafBlock = isBlock && Editor.hasInlines(editor, node)
@@ -72,6 +87,10 @@ const useChildren = (props: {
   const renderElementComponent = useCallback(
     (n: Element, i: number, cachedKey?: Key) => {
       const key = cachedKey ?? ReactEditor.findKey(editor, n)
+      const childCursors =
+        pathRef.current && hasCursors(cursors, [n, pathRef.current.concat(i)])
+          ? cursors
+          : null
 
       return (
         <ElementContext.Provider key={`provider-${key.id}`} value={n}>
@@ -84,6 +103,7 @@ const useChildren = (props: {
             renderPlaceholder={renderPlaceholder}
             renderLeaf={renderLeaf}
             renderText={renderText}
+            cursors={childCursors}
           />
         </ElementContext.Provider>
       )
@@ -96,15 +116,23 @@ const useChildren = (props: {
       renderPlaceholder,
       renderLeaf,
       renderText,
+      cursors,
     ]
   )
 
   const renderTextComponent = (n: Text, i: number) => {
     const key = ReactEditor.findKey(editor, n)
+    let ds = decorationsByChild[i]
+    if (pathRef.current && cursors?.length) {
+      const ranges = decorateCursors(cursors, [n, pathRef.current.concat(i)])
+      if (ranges.length > 0) {
+        ds = [...ds, ...ranges]
+      }
+    }
 
     return (
       <TextComponent
-        decorations={decorationsByChild[i]}
+        decorations={ds}
         key={key.id}
         isLast={i === node.children.length - 1}
         parent={node}

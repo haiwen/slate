@@ -39,6 +39,7 @@ import { getPointAboveTrailingNewline } from '../utils/trailing-newline'
 import { getCharacterMoveUnit } from '../utils/character-move'
 import { removeStrayComposition } from '../utils/misplaced-composition'
 import { ReactEditor } from '../plugin/react-editor'
+import { Cursors } from '../cursor'
 import { deleteMovedRange, getMovableRange } from '../utils/move-range'
 import { TRIPLE_CLICK } from '@seafile/slate-dom'
 import {
@@ -127,6 +128,7 @@ export interface RenderElementProps {
     dir?: 'rtl'
     ref: any
   }
+  cursors?: Cursors
 }
 
 /**
@@ -197,6 +199,7 @@ export type EditableProps = {
     | undefined
   as?: React.ElementType | undefined
   disableDefaultStyles?: boolean | undefined
+  cursors?: Cursors
 } & React.HTMLAttributes<HTMLDivElement>
 
 /**
@@ -224,6 +227,7 @@ export const Editable = forwardRef(
       style: userStyle = {},
       as: Component = 'div',
       disableDefaultStyles = false,
+      cursors,
       ...attributes
     } = props
     const editor = useSlate()
@@ -2489,6 +2493,7 @@ export const Editable = forwardRef(
                   renderPlaceholder={renderPlaceholder}
                   renderLeaf={renderLeaf}
                   renderText={renderText}
+                  cursors={cursors}
                 />
               </Component>
             </RestoreDOM>
