@@ -75,6 +75,7 @@ const Element = (props: {
   renderText?: (props: RenderTextProps) => React.JSX.Element
   renderLeaf?: (props: RenderLeafProps) => React.JSX.Element
   cursors?: Cursors
+  isComposing?: boolean
 }) => {
   const {
     decorations: parentDecorations,
@@ -85,6 +86,7 @@ const Element = (props: {
     renderLeaf,
     renderText,
     cursors,
+    isComposing,
   } = props
   const editor = useSlateStatic()
   const readOnly = useReadOnly()
@@ -133,6 +135,7 @@ const Element = (props: {
     renderLeaf,
     renderText,
     cursors,
+    isComposing,
   })
 
   // Attributes that the developer must mix into the element in their
@@ -202,7 +205,7 @@ const Element = (props: {
     NODE_TO_PARENT.set(text, element)
   }
 
-  return renderElement({ attributes, children, element })
+  return renderElement({ attributes, children, element, isComposing })
 }
 
 const MemoizedElement = React.memo(Element, (prev, next) => {
@@ -214,7 +217,8 @@ const MemoizedElement = React.memo(Element, (prev, next) => {
     prev.renderLeaf === next.renderLeaf &&
     prev.renderPlaceholder === next.renderPlaceholder &&
     isElementDecorationsEqual(prev.decorations, next.decorations) &&
-    prev.cursors === next.cursors
+    prev.cursors === next.cursors &&
+    prev.isComposing === next.isComposing
   )
 })
 

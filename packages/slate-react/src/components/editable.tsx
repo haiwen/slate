@@ -129,6 +129,7 @@ export interface RenderElementProps {
     ref: any
   }
   cursors?: Cursors
+  isComposing?: boolean
 }
 
 /**
@@ -245,6 +246,14 @@ export const Editable = forwardRef(
       return () => {
         EDITOR_TO_COMPOSING.delete(editor)
       }
+    }, [editor, isComposing])
+    const composingNode = useMemo(() => {
+      if (!isComposing) return null
+      const block = Editor.above(editor, {
+        mode: 'highest',
+        match: n => Element.isElement(n) && Editor.isBlock(editor, n),
+      })
+      return block ? block[0] : null
     }, [editor, isComposing])
     const ref = useRef<HTMLDivElement | null>(null)
     const previousChildren = useRef(editor.children)
@@ -2494,6 +2503,7 @@ export const Editable = forwardRef(
                   renderLeaf={renderLeaf}
                   renderText={renderText}
                   cursors={cursors}
+                  composingNode={composingNode}
                 />
               </Component>
             </RestoreDOM>

@@ -46,6 +46,8 @@ const useChildren = (props: {
   renderText?: (props: RenderTextProps) => React.JSX.Element
   renderLeaf?: (props: RenderLeafProps) => React.JSX.Element
   cursors?: Cursors
+  composingNode?: Node | null
+  isComposing?: boolean
 }) => {
   const {
     decorations,
@@ -56,6 +58,8 @@ const useChildren = (props: {
     renderText,
     renderLeaf,
     cursors,
+    composingNode,
+    isComposing,
   } = props
   const editor = useSlateStatic()
   IS_NODE_MAP_DIRTY.set(editor as ReactEditor, false)
@@ -91,6 +95,12 @@ const useChildren = (props: {
         pathRef.current && hasCursors(cursors, [n, pathRef.current.concat(i)])
           ? cursors
           : null
+      const childIsComposing =
+        isComposing ??
+        (composingNode != null &&
+          (composingNode.id != null
+            ? composingNode.id === n.id
+            : composingNode === n))
 
       return (
         <ElementContext.Provider key={`provider-${key.id}`} value={n}>
@@ -104,6 +114,7 @@ const useChildren = (props: {
             renderLeaf={renderLeaf}
             renderText={renderText}
             cursors={childCursors}
+            isComposing={childIsComposing}
           />
         </ElementContext.Provider>
       )
@@ -117,6 +128,8 @@ const useChildren = (props: {
       renderLeaf,
       renderText,
       cursors,
+      composingNode,
+      isComposing,
     ]
   )
 
