@@ -1,5 +1,5 @@
-import { Editor, Path, Range } from 'slate'
-import { DOMNode, DOMText, getSelection, isDOMNode } from 'slate-dom'
+import { Editor, Path, Range } from '@seafile/slate'
+import { DOMNode, DOMText, getSelection, isDOMNode } from '@seafile/slate-dom'
 import { ReactEditor } from '../plugin/react-editor'
 
 const isTextNode = (node: DOMNode | null | undefined): node is DOMText =>

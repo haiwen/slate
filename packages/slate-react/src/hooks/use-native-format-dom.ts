@@ -1,5 +1,5 @@
 import { useEffect, useMemo } from 'react'
-import { isDOMElement } from 'slate-dom'
+import { isDOMElement } from '@seafile/slate-dom'
 import { ReactEditor } from '../plugin/react-editor'
 
 const revertMutation = (mutation: MutationRecord) => {

@@ -6,14 +6,14 @@ import React, {
   useEffect,
 } from 'react'
 import { JSX } from 'react'
-import { Element, LeafPosition, Text } from 'slate'
+import { Element, LeafPosition, Text } from '@seafile/slate'
 import { ResizeObserver as ResizeObserverPolyfill } from '@juggle/resize-observer'
 import String from './string'
 import { isTextParentEquivalent } from '../utils/text-parent'
-import { PLACEHOLDER_SYMBOL, EDITOR_TO_PLACEHOLDER_ELEMENT } from 'slate-dom'
+import { PLACEHOLDER_SYMBOL, EDITOR_TO_PLACEHOLDER_ELEMENT } from '@seafile/slate-dom'
 import { RenderLeafProps, RenderPlaceholderProps } from './editable'
 import { useSlateStatic } from '../hooks/use-slate-static'
-import { IS_WEBKIT, IS_ANDROID } from 'slate-dom'
+import { IS_WEBKIT, IS_ANDROID } from '@seafile/slate-dom'
 
 // Delay the placeholder on Android to prevent the keyboard from closing.
 // (https://github.com/ianstormtaylor/slate/pull/5368)

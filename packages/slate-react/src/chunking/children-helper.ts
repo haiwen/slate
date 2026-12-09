@@ -1,5 +1,5 @@
-import { Editor, Descendant } from 'slate'
-import { Key } from 'slate-dom'
+import { Editor, Descendant } from '@seafile/slate'
+import { Key } from '@seafile/slate-dom'
 import { ChunkLeaf } from './types'
 import { ReactEditor } from '../plugin/react-editor'
 

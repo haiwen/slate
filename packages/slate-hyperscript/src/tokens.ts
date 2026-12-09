@@ -1,4 +1,4 @@
-import { Node, Path, Point, Text } from 'slate'
+import { Node, Path, Point, Text } from '@seafile/slate'
 import { HyperscriptPointRef, HyperscriptRangeRef } from './refs'
 
 /**

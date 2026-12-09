@@ -1,5 +1,5 @@
 {
-  "name": "slate-dom",
+  "name": "@seafile/slate-dom",
   "description": "Tools for building completely customizable richtext editors with React.",
   "version": "0.147.3",
   "license": "MIT",
@@ -24,20 +24,20 @@
   },
   "devDependencies": {
     "@babel/runtime": "^7.23.2",
+    "@seafile/slate": "^0.147.4",
+    "@seafile/slate-hyperscript": "^0.138.3",
     "@types/is-hotkey": "^0.1.8",
     "@types/jest": "29.5.6",
     "@types/jsdom": "^21.1.4",
     "@types/lodash": "^4.14.200",
     "@types/resize-observer-browser": "^0.1.8",
-    "slate": "^0.147.4",
-    "slate-hyperscript": "^0.138.3",
     "source-map-loader": "^4.0.1"
   },
   "peerDependencies": {
-    "slate": ">=0.121.0"
+    "@seafile/slate": ">=0.121.0"
   },
   "umdGlobals": {
-    "slate": "Slate"
+    "@seafile/slate": "Slate"
   },
   "keywords": [
     "canvas",
@@ -60,5 +60,8 @@
     "text",
     "wysiwyg",
     "wysiwym"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }

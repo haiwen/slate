@@ -6,7 +6,13 @@
   ],
   "commit": false,
   "linked": [
-    ["slate", "slate-dom", "slate-history", "slate-hyperscript", "slate-react"]
+    [
+      "@seafile/slate",
+      "@seafile/slate-dom",
+      "@seafile/slate-history",
+      "@seafile/slate-hyperscript",
+      "@seafile/slate-react"
+    ]
   ],
   "access": "public",
   "baseBranch": "main",

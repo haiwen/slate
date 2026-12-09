@@ -10,7 +10,7 @@ import {
   PathRef,
   Range,
   Transforms,
-} from 'slate'
+} from '@seafile/slate'
 import {
   TextDiff,
   transformPendingPoint,

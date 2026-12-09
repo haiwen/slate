@@ -1,5 +1,5 @@
-import { Descendant } from 'slate'
-import { Key } from 'slate-dom'
+import { Descendant } from '@seafile/slate'
+import { Key } from '@seafile/slate-dom'
 
 export interface ChunkTree {
   type: 'root'

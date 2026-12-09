@@ -1,4 +1,4 @@
-import { Editor, Node, Path, Point } from 'slate'
+import { Editor, Node, Path, Point } from '@seafile/slate'
 
 export const getCharacterMoveUnit = (
   editor: Editor,

@@ -1,4 +1,4 @@
-import { Element, Node, Text } from 'slate'
+import { Element, Node, Text } from '@seafile/slate'
 
 const hasSameProperties = (prev: Element, next: Element) => {
   const prevKeys = Object.keys(prev).filter(key => key !== 'children')

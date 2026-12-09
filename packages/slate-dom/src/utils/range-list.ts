@@ -1,4 +1,4 @@
-import { Ancestor, DecoratedRange, Editor, Range } from 'slate'
+import { Ancestor, DecoratedRange, Editor, Range } from '@seafile/slate'
 import { PLACEHOLDER_SYMBOL } from './weak-maps'
 import { DOMEditor } from '../plugin/dom-editor'
 

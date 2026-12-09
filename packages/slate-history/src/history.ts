@@ -1,4 +1,4 @@
-import { Operation, Range, isObject } from 'slate'
+import { Operation, Range, isObject } from '@seafile/slate'
 
 interface Batch {
   operations: Operation[]

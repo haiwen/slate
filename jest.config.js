@@ -5,11 +5,20 @@ const config = {
     '^.+\\.(ts|tsx)$': [
       'ts-jest',
       {
-        tsconfig: '<rootDir>/packages/slate-react/tsconfig.json',
+        tsconfig: '<rootDir>/config/typescript/tsconfig.jest.json',
       },
     ],
   },
   testEnvironment: 'jsdom',
+  moduleNameMapper: {
+    '^slate$': '@seafile/slate',
+    '^slate/(.*)$': '@seafile/slate/$1',
+    '^slate-dom$': '@seafile/slate-dom',
+    '^slate-dom/(.*)$': '@seafile/slate-dom/$1',
+    '^slate-history$': '@seafile/slate-history',
+    '^slate-hyperscript$': '@seafile/slate-hyperscript',
+    '^slate-react$': '@seafile/slate-react',
+  },
   collectCoverage: true,
   collectCoverageFrom: ['./packages/slate-react/src/chunking/*'],
   coverageThreshold: {

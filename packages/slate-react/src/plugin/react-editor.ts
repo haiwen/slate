@@ -1,5 +1,5 @@
-import { Ancestor } from 'slate'
-import { DOMEditor, type DOMEditorInterface } from 'slate-dom'
+import { Ancestor } from '@seafile/slate'
+import { DOMEditor, type DOMEditorInterface } from '@seafile/slate-dom'
 
 /**
  * A React and DOM-specific version of the `Editor` interface.

@@ -10,7 +10,7 @@ import {
   Range,
   Scrubber,
   Transforms,
-} from 'slate'
+} from '@seafile/slate'
 import { TextDiff } from '../utils/diff-text'
 import {
   closestShadowAware,

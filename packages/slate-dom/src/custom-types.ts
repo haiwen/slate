@@ -1,7 +1,7 @@
-import { BaseRange, BaseText } from 'slate'
+import { BaseRange, BaseText } from '@seafile/slate'
 import { DOMEditor } from './plugin/dom-editor'
 
-declare module 'slate' {
+declare module '@seafile/slate' {
   interface CustomTypes {
     Editor: DOMEditor
     Text: BaseText & {

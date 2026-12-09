@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useMemo, useRef } from 'react'
-import { Editor } from 'slate'
+import { Editor } from '@seafile/slate'
 import { useIsomorphicLayoutEffect } from './use-isomorphic-layout-effect'
 import { useSlateStatic } from './use-slate-static'
 import { useGenericSelector } from './use-generic-selector'

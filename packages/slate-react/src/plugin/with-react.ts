@@ -1,6 +1,6 @@
 import ReactDOM from 'react-dom'
-import { BaseEditor, Node, Operation } from 'slate'
-import { withDOM, IS_ANDROID, EDITOR_TO_PENDING_SELECTION } from 'slate-dom'
+import { BaseEditor, Node, Operation } from '@seafile/slate'
+import { withDOM, IS_ANDROID, EDITOR_TO_PENDING_SELECTION } from '@seafile/slate-dom'
 import { ReactEditor } from './react-editor'
 import { REACT_MAJOR_VERSION } from '../utils/environment'
 import { getChunkTreeForNode } from '../chunking'

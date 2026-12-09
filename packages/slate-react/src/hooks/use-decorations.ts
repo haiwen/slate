@@ -13,8 +13,8 @@ import {
   Node,
   NodeEntry,
   Range,
-} from 'slate'
-import { isTextDecorationsEqual, isElementDecorationsEqual } from 'slate-dom'
+} from '@seafile/slate'
+import { isTextDecorationsEqual, isElementDecorationsEqual } from '@seafile/slate-dom'
 import { useSlateStatic } from './use-slate-static'
 import { ReactEditor } from '../plugin/react-editor'
 import { useGenericSelector } from './use-generic-selector'

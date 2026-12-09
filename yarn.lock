@@ -2974,6 +2974,120 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@seafile/slate-dom@npm:^0.147.3, @seafile/slate-dom@workspace:*, @seafile/slate-dom@workspace:packages/slate-dom":
+  version: 0.0.0-use.local
+  resolution: "@seafile/slate-dom@workspace:packages/slate-dom"
+  dependencies:
+    "@babel/runtime": "npm:^7.23.2"
+    "@juggle/resize-observer": "npm:^3.4.0"
+    "@seafile/slate": "npm:^0.147.4"
+    "@seafile/slate-hyperscript": "npm:^0.138.3"
+    "@types/is-hotkey": "npm:^0.1.8"
+    "@types/jest": "npm:29.5.6"
+    "@types/jsdom": "npm:^21.1.4"
+    "@types/lodash": "npm:^4.14.200"
+    "@types/resize-observer-browser": "npm:^0.1.8"
+    direction: "npm:^1.0.4"
+    is-hotkey: "npm:^0.2.0"
+    is-plain-object: "npm:^5.0.0"
+    lodash: "npm:^4.17.21"
+    scroll-into-view-if-needed: "npm:^3.1.0"
+    source-map-loader: "npm:^4.0.1"
+    tiny-invariant: "npm:1.3.1"
+  peerDependencies:
+    "@seafile/slate": ">=0.121.0"
+  languageName: unknown
+  linkType: soft
+
+"@seafile/slate-history@npm:^0.144.0, @seafile/slate-history@workspace:*, @seafile/slate-history@workspace:packages/slate-history":
+  version: 0.0.0-use.local
+  resolution: "@seafile/slate-history@workspace:packages/slate-history"
+  dependencies:
+    "@babel/runtime": "npm:^7.23.2"
+    "@seafile/slate": "npm:^0.147.4"
+    "@seafile/slate-hyperscript": "npm:^0.138.3"
+    "@types/mocha": "npm:^10.0.10"
+    "@types/node": "npm:^25.0.9"
+    lodash: "npm:^4.17.21"
+    source-map-loader: "npm:^4.0.1"
+  peerDependencies:
+    "@seafile/slate": ">=0.114.3"
+  languageName: unknown
+  linkType: soft
+
+"@seafile/slate-hyperscript@npm:^0.138.3, @seafile/slate-hyperscript@workspace:*, @seafile/slate-hyperscript@workspace:packages/slate-hyperscript":
+  version: 0.0.0-use.local
+  resolution: "@seafile/slate-hyperscript@workspace:packages/slate-hyperscript"
+  dependencies:
+    "@babel/runtime": "npm:^7.23.2"
+    "@seafile/slate": "npm:^0.147.4"
+    "@types/mocha": "npm:^10.0.10"
+    "@types/node": "npm:^25.0.9"
+    source-map-loader: "npm:^4.0.1"
+  peerDependencies:
+    "@seafile/slate": ">=0.114.3"
+  languageName: unknown
+  linkType: soft
+
+"@seafile/slate-react@workspace:*, @seafile/slate-react@workspace:packages/slate-react":
+  version: 0.0.0-use.local
+  resolution: "@seafile/slate-react@workspace:packages/slate-react"
+  dependencies:
+    "@babel/runtime": "npm:^7.23.2"
+    "@juggle/resize-observer": "npm:^3.4.0"
+    "@seafile/slate": "npm:^0.147.7"
+    "@seafile/slate-dom": "npm:^0.147.3"
+    "@seafile/slate-history": "npm:^0.144.0"
+    "@seafile/slate-hyperscript": "npm:^0.138.3"
+    "@testing-library/dom": "npm:10.4.1"
+    "@testing-library/jest-dom": "npm:^6.6.3"
+    "@testing-library/react": "npm:16.3.0"
+    "@types/is-hotkey": "npm:^0.1.8"
+    "@types/jest": "npm:29.5.6"
+    "@types/jsdom": "npm:^21.1.4"
+    "@types/lodash": "npm:^4.14.200"
+    "@types/react": "npm:19.2.18"
+    "@types/react-dom": "npm:19.2.7"
+    "@types/resize-observer-browser": "npm:^0.1.8"
+    direction: "npm:^1.0.4"
+    is-hotkey: "npm:^0.2.0"
+    lodash: "npm:^4.17.21"
+    react: "npm:19.2.8"
+    react-dom: "npm:19.2.8"
+    scroll-into-view-if-needed: "npm:^3.1.0"
+    source-map-loader: "npm:^4.0.1"
+    tiny-invariant: "npm:1.3.1"
+  peerDependencies:
+    "@seafile/slate": ">=0.121.0"
+    "@seafile/slate-dom": ">=0.141.0"
+    "@types/lodash": ^4.14.0
+    "@types/react": ">=18.0.0"
+    react: ">=18.2.0"
+    react-dom: ">=18.2.0"
+  peerDependenciesMeta:
+    "@types/lodash":
+      optional: true
+    "@types/react":
+      optional: true
+  languageName: unknown
+  linkType: soft
+
+"@seafile/slate@npm:^0.147.4, @seafile/slate@npm:^0.147.7, @seafile/slate@workspace:*, @seafile/slate@workspace:packages/slate":
+  version: 0.0.0-use.local
+  resolution: "@seafile/slate@workspace:packages/slate"
+  dependencies:
+    "@babel/runtime": "npm:^7.23.2"
+    "@seafile/slate-history": "npm:^0.144.0"
+    "@seafile/slate-hyperscript": "npm:^0.138.3"
+    "@types/lodash": "npm:^4.17.23"
+    "@types/mocha": "npm:^10.0.10"
+    "@types/node": "npm:^25.0.9"
+    fast-check: "npm:4.10.2"
+    lodash: "npm:^4.17.21"
+    source-map-loader: "npm:^4.0.1"
+  languageName: unknown
+  linkType: soft
+
 "@sinclair/typebox@npm:^0.27.8":
   version: 0.27.8
   resolution: "@sinclair/typebox@npm:0.27.8"
@@ -10816,61 +10930,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"slate-dom@npm:^0.147.3, slate-dom@workspace:*, slate-dom@workspace:packages/slate-dom":
-  version: 0.0.0-use.local
-  resolution: "slate-dom@workspace:packages/slate-dom"
-  dependencies:
-    "@babel/runtime": "npm:^7.23.2"
-    "@juggle/resize-observer": "npm:^3.4.0"
-    "@types/is-hotkey": "npm:^0.1.8"
-    "@types/jest": "npm:29.5.6"
-    "@types/jsdom": "npm:^21.1.4"
-    "@types/lodash": "npm:^4.14.200"
-    "@types/resize-observer-browser": "npm:^0.1.8"
-    direction: "npm:^1.0.4"
-    is-hotkey: "npm:^0.2.0"
-    is-plain-object: "npm:^5.0.0"
-    lodash: "npm:^4.17.21"
-    scroll-into-view-if-needed: "npm:^3.1.0"
-    slate: "npm:^0.147.4"
-    slate-hyperscript: "npm:^0.138.3"
-    source-map-loader: "npm:^4.0.1"
-    tiny-invariant: "npm:1.3.1"
-  peerDependencies:
-    slate: ">=0.121.0"
-  languageName: unknown
-  linkType: soft
-
-"slate-history@npm:^0.144.0, slate-history@workspace:*, slate-history@workspace:packages/slate-history":
-  version: 0.0.0-use.local
-  resolution: "slate-history@workspace:packages/slate-history"
-  dependencies:
-    "@babel/runtime": "npm:^7.23.2"
-    "@types/mocha": "npm:^10.0.10"
-    "@types/node": "npm:^25.0.9"
-    lodash: "npm:^4.17.21"
-    slate: "npm:^0.147.4"
-    slate-hyperscript: "npm:^0.138.3"
-    source-map-loader: "npm:^4.0.1"
-  peerDependencies:
-    slate: ">=0.114.3"
-  languageName: unknown
-  linkType: soft
-
-"slate-hyperscript@npm:^0.138.3, slate-hyperscript@workspace:*, slate-hyperscript@workspace:packages/slate-hyperscript":
-  version: 0.0.0-use.local
-  resolution: "slate-hyperscript@workspace:packages/slate-hyperscript"
-  dependencies:
-    "@babel/runtime": "npm:^7.23.2"
-    "@types/mocha": "npm:^10.0.10"
-    "@types/node": "npm:^25.0.9"
-    slate: "npm:^0.147.4"
-    source-map-loader: "npm:^4.0.1"
-  peerDependencies:
-    slate: ">=0.114.3"
-  languageName: unknown
-  linkType: soft
-
 "slate-packages@workspace:.":
   version: 0.0.0-use.local
   resolution: "slate-packages@workspace:."
@@ -10895,6 +10954,11 @@ __metadata:
     "@fontsource/material-icons": "npm:^5.3.0"
     "@fontsource/roboto": "npm:^5.3.0"
     "@playwright/test": "npm:^1.62.1"
+    "@seafile/slate": "workspace:*"
+    "@seafile/slate-dom": "workspace:*"
+    "@seafile/slate-history": "workspace:*"
+    "@seafile/slate-hyperscript": "workspace:*"
+    "@seafile/slate-react": "workspace:*"
     "@slate-yjs/core": "npm:1.0.2"
     "@types/is-hotkey": "npm:^0.1.10"
     "@types/is-url": "npm:^1.2.32"
@@ -10946,75 +11010,11 @@ __metadata:
     rollup-plugin-typescript2: "npm:^0.36.0"
     shell-quote: "npm:^1.8.1"
     simple-git-hooks: "npm:^2.9.0"
-    slate: "workspace:*"
-    slate-dom: "workspace:*"
-    slate-history: "workspace:*"
-    slate-hyperscript: "workspace:*"
-    slate-react: "workspace:*"
     source-map-loader: "npm:^4.0.1"
     ts-jest: "npm:^29.1.1"
     typescript: "npm:6.0.3"
     unified: "npm:^11.0.5"
     yjs: "npm:13.6.33"
-  languageName: unknown
-  linkType: soft
-
-"slate-react@workspace:*, slate-react@workspace:packages/slate-react":
-  version: 0.0.0-use.local
-  resolution: "slate-react@workspace:packages/slate-react"
-  dependencies:
-    "@babel/runtime": "npm:^7.23.2"
-    "@juggle/resize-observer": "npm:^3.4.0"
-    "@testing-library/dom": "npm:10.4.1"
-    "@testing-library/jest-dom": "npm:^6.6.3"
-    "@testing-library/react": "npm:16.3.0"
-    "@types/is-hotkey": "npm:^0.1.8"
-    "@types/jest": "npm:29.5.6"
-    "@types/jsdom": "npm:^21.1.4"
-    "@types/lodash": "npm:^4.14.200"
-    "@types/react": "npm:19.2.18"
-    "@types/react-dom": "npm:19.2.7"
-    "@types/resize-observer-browser": "npm:^0.1.8"
-    direction: "npm:^1.0.4"
-    is-hotkey: "npm:^0.2.0"
-    lodash: "npm:^4.17.21"
-    react: "npm:19.2.8"
-    react-dom: "npm:19.2.8"
-    scroll-into-view-if-needed: "npm:^3.1.0"
-    slate: "npm:^0.147.7"
-    slate-dom: "npm:^0.147.3"
-    slate-history: "npm:^0.144.0"
-    slate-hyperscript: "npm:^0.138.3"
-    source-map-loader: "npm:^4.0.1"
-    tiny-invariant: "npm:1.3.1"
-  peerDependencies:
-    "@types/lodash": ^4.14.0
-    "@types/react": ">=18.0.0"
-    react: ">=18.2.0"
-    react-dom: ">=18.2.0"
-    slate: ">=0.121.0"
-    slate-dom: ">=0.141.0"
-  peerDependenciesMeta:
-    "@types/lodash":
-      optional: true
-    "@types/react":
-      optional: true
-  languageName: unknown
-  linkType: soft
-
-"slate@npm:^0.147.4, slate@npm:^0.147.7, slate@workspace:*, slate@workspace:packages/slate":
-  version: 0.0.0-use.local
-  resolution: "slate@workspace:packages/slate"
-  dependencies:
-    "@babel/runtime": "npm:^7.23.2"
-    "@types/lodash": "npm:^4.17.23"
-    "@types/mocha": "npm:^10.0.10"
-    "@types/node": "npm:^25.0.9"
-    fast-check: "npm:4.10.2"
-    lodash: "npm:^4.17.21"
-    slate-history: "npm:^0.144.0"
-    slate-hyperscript: "npm:^0.138.3"
-    source-map-loader: "npm:^4.0.1"
   languageName: unknown
   linkType: soft
 

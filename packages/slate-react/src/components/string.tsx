@@ -1,10 +1,10 @@
 import React, { forwardRef, memo, useRef, useState } from 'react'
-import { Editor, Text, Path, Element, Node } from 'slate'
+import { Editor, Text, Path, Element, Node } from '@seafile/slate'
 
 import { ReactEditor, useSlateStatic } from '..'
 import { useIsomorphicLayoutEffect } from '../hooks/use-isomorphic-layout-effect'
-import { IS_ANDROID, IS_COMPOSING, IS_FIREFOX, DOMText } from 'slate-dom'
-import { MARK_PLACEHOLDER_SYMBOL } from 'slate-dom'
+import { IS_ANDROID, IS_COMPOSING, IS_FIREFOX, DOMText } from '@seafile/slate-dom'
+import { MARK_PLACEHOLDER_SYMBOL } from '@seafile/slate-dom'
 
 /**
  * Leaf content strings.

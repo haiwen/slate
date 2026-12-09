@@ -1,4 +1,4 @@
-import { Editor, Node, Path, Point, Range, Transforms } from 'slate'
+import { Editor, Node, Path, Point, Range, Transforms } from '@seafile/slate'
 
 const blockPathAt = (editor: Editor, point: Point): Path | undefined =>
   Editor.above(editor, {

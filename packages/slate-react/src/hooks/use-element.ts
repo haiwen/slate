@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react'
-import { Element } from 'slate'
+import { Element } from '@seafile/slate'
 
 export const ElementContext = createContext<Element | null>(null)
 

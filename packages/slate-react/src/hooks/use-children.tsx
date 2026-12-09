@@ -1,6 +1,6 @@
 import React, { useCallback, useRef } from 'react'
-import { Ancestor, Editor, Element, DecoratedRange, Text, Node } from 'slate'
-import { Key, isElementDecorationsEqual } from 'slate-dom'
+import { Ancestor, Editor, Element, DecoratedRange, Text, Node } from '@seafile/slate'
+import { Key, isElementDecorationsEqual } from '@seafile/slate-dom'
 import {
   RenderChunkProps,
   RenderElementProps,
@@ -17,7 +17,7 @@ import {
   NODE_TO_INDEX,
   NODE_TO_PARENT,
   splitDecorationsByChild,
-} from 'slate-dom'
+} from '@seafile/slate-dom'
 import { useSlateStatic } from './use-slate-static'
 import { getChunkTreeForNode } from '../chunking'
 import ChunkTree from '../components/chunk-tree'

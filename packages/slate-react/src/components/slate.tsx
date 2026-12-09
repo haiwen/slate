@@ -7,13 +7,13 @@ import {
   Scrubber,
   Selection,
   Transforms,
-} from 'slate'
+} from '@seafile/slate'
 import {
   copyNodeInUse,
   EDITOR_TO_ON_CHANGE,
   EDITOR_TO_PENDING_ACTION,
   EDITOR_TO_PENDING_DIFFS,
-} from 'slate-dom'
+} from '@seafile/slate-dom'
 import { FocusedContext } from '../hooks/use-focused'
 import { EDITOR_TO_COMPOSING } from '../hooks/use-composing'
 import { useIsomorphicLayoutEffect } from '../hooks/use-isomorphic-layout-effect'

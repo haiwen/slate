@@ -1,5 +1,5 @@
 import { MutableRefObject, useContext, useMemo, useReducer } from 'react'
-import { Editor } from 'slate'
+import { Editor } from '@seafile/slate'
 import { SlateSelectorContext } from './use-slate-selector'
 import { useSlateStatic } from './use-slate-static'
 import { useIsomorphicLayoutEffect } from './use-isomorphic-layout-effect'

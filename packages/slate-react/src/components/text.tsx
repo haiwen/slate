@@ -1,12 +1,12 @@
 import React, { useCallback, useRef } from 'react'
-import { Element, Text as SlateText, DecoratedRange } from 'slate'
+import { Element, Text as SlateText, DecoratedRange } from '@seafile/slate'
 import { ReactEditor, useSlateStatic } from '..'
-import { isTextDecorationsEqual } from 'slate-dom'
+import { isTextDecorationsEqual } from '@seafile/slate-dom'
 import {
   EDITOR_TO_KEY_TO_ELEMENT,
   ELEMENT_TO_NODE,
   NODE_TO_ELEMENT,
-} from 'slate-dom'
+} from '@seafile/slate-dom'
 import {
   RenderLeafProps,
   RenderPlaceholderProps,

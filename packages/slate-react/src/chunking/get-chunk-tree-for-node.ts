@@ -1,5 +1,5 @@
-import { Ancestor, Editor } from 'slate'
-import { Key } from 'slate-dom'
+import { Ancestor, Editor } from '@seafile/slate'
+import { Key } from '@seafile/slate-dom'
 import { ChunkTree } from './types'
 import { ReconcileOptions, reconcileChildren } from './reconcile-children'
 import { ReactEditor } from '../plugin/react-editor'

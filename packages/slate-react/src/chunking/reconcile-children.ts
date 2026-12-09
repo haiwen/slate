@@ -1,4 +1,4 @@
-import { Editor, Descendant } from 'slate'
+import { Editor, Descendant } from '@seafile/slate'
 import { ChunkTree, ChunkLeaf } from './types'
 import { ChunkTreeHelper, ChunkTreeHelperOptions } from './chunk-tree-helper'
 import { ChildrenHelper } from './children-helper'

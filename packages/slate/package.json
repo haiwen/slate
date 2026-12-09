@@ -1,5 +1,5 @@
 {
-  "name": "slate",
+  "name": "@seafile/slate",
   "description": "A completely customizable framework for building rich text editors.",
   "version": "0.147.8",
   "license": "MIT",
@@ -15,13 +15,13 @@
   ],
   "devDependencies": {
     "@babel/runtime": "^7.23.2",
+    "@seafile/slate-history": "^0.144.0",
+    "@seafile/slate-hyperscript": "^0.138.3",
     "@types/lodash": "^4.17.23",
     "@types/mocha": "^10.0.10",
     "@types/node": "^25.0.9",
     "fast-check": "4.10.2",
     "lodash": "^4.17.21",
-    "slate-history": "^0.144.0",
-    "slate-hyperscript": "^0.138.3",
     "source-map-loader": "^4.0.1"
   },
   "keywords": [
@@ -44,5 +44,8 @@
     "text",
     "wysiwyg",
     "wysiwym"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }

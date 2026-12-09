@@ -7,7 +7,7 @@ import {
   Range,
   RangeRef,
   Text,
-} from 'slate'
+} from '@seafile/slate'
 import { TextDiff } from './diff-text'
 import { Key } from './key'
 

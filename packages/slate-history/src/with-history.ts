@@ -1,4 +1,4 @@
-import { Editor, Operation, Path, Transforms } from 'slate'
+import { Editor, Operation, Path, Transforms } from '@seafile/slate'
 
 import { HistoryEditor } from './history-editor'
 import { rebaseHistory } from './rebase'

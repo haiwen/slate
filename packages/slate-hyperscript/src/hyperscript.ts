@@ -1,4 +1,4 @@
-import { Element, createEditor as makeEditor, isObject } from 'slate'
+import { Element, createEditor as makeEditor, isObject } from '@seafile/slate'
 import {
   createAnchor,
   createCursor,

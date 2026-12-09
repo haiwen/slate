@@ -1,6 +1,6 @@
 import React, { ComponentProps, Fragment, useEffect } from 'react'
-import { Element } from 'slate'
-import { Key } from 'slate-dom'
+import { Element } from '@seafile/slate'
+import { Key } from '@seafile/slate-dom'
 import { RenderChunkProps } from './editable'
 import {
   Chunk as TChunk,

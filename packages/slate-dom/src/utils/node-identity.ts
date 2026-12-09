@@ -1,4 +1,4 @@
-import { Node } from 'slate'
+import { Node } from '@seafile/slate'
 import { NODE_TO_PARENT } from './weak-maps'
 
 const INSERTED_NODES: WeakSet<Node> = new WeakSet()

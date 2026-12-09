@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["../../packages/slate-react/src/**/*"],
+  "compilerOptions": {
+    "baseUrl": "../..",
+    "paths": {
+      "slate": ["./packages/slate/dist/index.d.ts"],
+      "slate/*": ["./packages/slate/*"],
+      "slate-dom": ["./packages/slate-dom/dist/index.d.ts"],
+      "slate-dom/*": ["./packages/slate-dom/*"],
+      "slate-history": ["./packages/slate-history/dist/index.d.ts"],
+      "slate-hyperscript": ["./packages/slate-hyperscript/dist/index.d.ts"],
+      "slate-react": ["./packages/slate-react/dist/index.d.ts"]
+    }
+  }
+}

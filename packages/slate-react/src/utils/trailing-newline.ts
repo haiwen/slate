@@ -1,4 +1,4 @@
-import { Editor, Node, Point } from 'slate'
+import { Editor, Node, Point } from '@seafile/slate'
 import { ReactEditor } from '../plugin/react-editor'
 
 const caretTop = (editor: ReactEditor, point: Point) => {

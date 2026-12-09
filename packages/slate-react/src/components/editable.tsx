@@ -25,7 +25,7 @@ import {
   Transforms,
   DecoratedRange,
   LeafPosition,
-} from 'slate'
+} from '@seafile/slate'
 import { useAndroidInputManager } from '../hooks/android-input-manager/use-android-input-manager'
 import useChildren from '../hooks/use-children'
 import { DecorateContext, useDecorateContext } from '../hooks/use-decorations'
@@ -40,7 +40,7 @@ import { getCharacterMoveUnit } from '../utils/character-move'
 import { removeStrayComposition } from '../utils/misplaced-composition'
 import { ReactEditor } from '../plugin/react-editor'
 import { deleteMovedRange, getMovableRange } from '../utils/move-range'
-import { TRIPLE_CLICK } from 'slate-dom'
+import { TRIPLE_CLICK } from '@seafile/slate-dom'
 import {
   containsShadowAware,
   DOMElement,
@@ -52,7 +52,7 @@ import {
   isDOMElement,
   isDOMNode,
   isPlainTextOnlyPaste,
-} from 'slate-dom'
+} from '@seafile/slate-dom'
 import {
   CAN_USE_DOM,
   HAS_BEFORE_INPUT_SUPPORT,
@@ -64,8 +64,8 @@ import {
   IS_WEBKIT,
   IS_UC_MOBILE,
   IS_WECHATBROWSER,
-} from 'slate-dom'
-import { Hotkeys } from 'slate-dom'
+} from '@seafile/slate-dom'
+import { Hotkeys } from '@seafile/slate-dom'
 import {
   IS_NODE_MAP_DIRTY,
   EDITOR_TO_ELEMENT,
@@ -81,7 +81,7 @@ import {
   MARK_PLACEHOLDER_SYMBOL,
   NODE_TO_ELEMENT,
   PLACEHOLDER_SYMBOL,
-} from 'slate-dom'
+} from '@seafile/slate-dom'
 import { RestoreDOM } from './restore-dom/restore-dom'
 import { AndroidInputManager } from '../hooks/android-input-manager/android-input-manager'
 import { ComposingContext, EDITOR_TO_COMPOSING } from '../hooks/use-composing'

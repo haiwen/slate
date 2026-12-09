@@ -1,6 +1,6 @@
 import { RefObject } from 'react'
 import { ReactEditor } from '../../plugin/react-editor'
-import { isDOMElement, isTrackedMutation } from 'slate-dom'
+import { isDOMElement, isTrackedMutation } from '@seafile/slate-dom'
 
 export type RestoreDOMManager = {
   registerMutations: (mutations: MutationRecord[]) => void

@@ -1,5 +1,5 @@
-import { Path } from 'slate'
-import { Key } from 'slate-dom'
+import { Path } from '@seafile/slate'
+import { Key } from '@seafile/slate-dom'
 import {
   Chunk,
   ChunkTree,

@@ -2,7 +2,7 @@ import { DebouncedFunc } from 'lodash'
 // Default import: the UMD build resolves react-dom through its CommonJS entry,
 // whose named exports rollup cannot discover statically.
 import ReactDOM from 'react-dom'
-import { Editor, Location, Node, Path, Point, Range, Transforms } from 'slate'
+import { Editor, Location, Node, Path, Point, Range, Transforms } from '@seafile/slate'
 import { ReactEditor } from '../../plugin/react-editor'
 import {
   applyStringDiff,
@@ -14,13 +14,13 @@ import {
   targetRange,
   TextDiff,
   verifyDiffState,
-} from 'slate-dom'
+} from '@seafile/slate-dom'
 import {
   isDOMSelection,
   isDOMNode,
   isTrackedMutation,
   IS_FIREFOX,
-} from 'slate-dom'
+} from '@seafile/slate-dom'
 import {
   EDITOR_TO_FORCE_RENDER,
   EDITOR_TO_PENDING_ACTION,
@@ -31,7 +31,7 @@ import {
   EDITOR_TO_USER_MARKS,
   IS_COMPOSING,
   IS_NODE_MAP_DIRTY,
-} from 'slate-dom'
+} from '@seafile/slate-dom'
 
 export type Action = { at?: Point | Range; run: () => void }
 

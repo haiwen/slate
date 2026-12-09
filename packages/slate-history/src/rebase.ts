@@ -1,4 +1,4 @@
-import { Operation, Path, Point, Range } from 'slate'
+import { Operation, Path, Point, Range } from '@seafile/slate'
 import { History } from './history'
 
 type Side = 'before' | 'after'
