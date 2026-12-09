@@ -3084,6 +3084,7 @@ __metadata:
     "@types/node": "npm:^25.0.9"
     fast-check: "npm:4.10.2"
     lodash: "npm:^4.17.21"
+    slugid: "npm:^3.2.0"
     source-map-loader: "npm:^4.0.1"
   languageName: unknown
   linkType: soft
@@ -11028,6 +11029,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"slugid@npm:^3.2.0":
+  version: 3.2.0
+  resolution: "slugid@npm:3.2.0"
+  dependencies:
+    uuid: "npm:^8.3.2"
+  checksum: 10/2bb790dda52c4750fe6cc3df923bb5743fe718988ab8f09b7852782b984680fe06fe54e013146fd69e1ede0678848e9bb13b15523f11ab3023e2dd106df9b97b
+  languageName: node
+  linkType: hard
+
 "source-map-js@npm:^1.0.2, source-map-js@npm:^1.2.2":
   version: 1.2.2
   resolution: "source-map-js@npm:1.2.2"
@@ -12037,6 +12047,15 @@ __metadata:
     querystringify: "npm:^2.1.1"
     requires-port: "npm:^1.0.0"
   checksum: 10/c9e96bc8c5b34e9f05ddfeffc12f6aadecbb0d971b3cc26015b58d5b44676a99f50d5aeb1e5c9e61fa4d49961ae3ab1ae997369ed44da51b2f5ac010d188e6ad
+  languageName: node
+  linkType: hard
+
+"uuid@npm:^8.3.2":
+  version: 8.3.2
+  resolution: "uuid@npm:8.3.2"
+  bin:
+    uuid: dist/bin/uuid
+  checksum: 10/9a5f7aa1d6f56dd1e8d5f2478f855f25c645e64e26e347a98e98d95781d5ed20062d6cca2eecb58ba7c84bc3910be95c0451ef4161906abaab44f9cb68ffbdd1
   languageName: node
   linkType: hard
 

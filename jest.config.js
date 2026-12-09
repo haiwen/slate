@@ -1,3 +1,8 @@
+const { createRequire } = require('module')
+
+const slateRequire = createRequire(require.resolve('@seafile/slate'))
+const slugidRequire = createRequire(slateRequire.resolve('slugid'))
+
 const config = {
   testMatch: ['<rootDir>/packages/slate-react/test/**/*.{js,ts,tsx,jsx}'],
   preset: 'ts-jest',
@@ -18,6 +23,7 @@ const config = {
     '^slate-history$': '@seafile/slate-history',
     '^slate-hyperscript$': '@seafile/slate-hyperscript',
     '^slate-react$': '@seafile/slate-react',
+    '^uuid$': slugidRequire.resolve('uuid'),
   },
   collectCoverage: true,
   collectCoverageFrom: ['./packages/slate-react/src/chunking/*'],

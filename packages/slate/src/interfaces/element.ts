@@ -15,6 +15,7 @@ import {
  */
 
 export interface BaseElement {
+  id?: string
   children: Descendant[]
 }
 

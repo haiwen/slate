@@ -1,3 +1,4 @@
+import { nice } from 'slugid'
 import {
   Descendant,
   Editor,
@@ -63,6 +64,7 @@ export const GeneralTransforms: GeneralTransforms = {
             )
           }
 
+          if (!node.id) node.id = nice()
           return insertChildren(children, index, node)
         })
 
@@ -408,6 +410,7 @@ export const GeneralTransforms: GeneralTransforms = {
             }
           }
 
+          if (!nextNode.id) nextNode.id = nice()
           return replaceChildren(children, index, 1, newNode, nextNode)
         })
 

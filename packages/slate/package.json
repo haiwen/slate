@@ -47,5 +47,8 @@
   ],
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "slugid": "^3.2.0"
   }
 }

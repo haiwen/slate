@@ -1,3 +1,4 @@
+import { createRequire } from 'module'
 import babel from 'rollup-plugin-babel'
 import commonjs from 'rollup-plugin-commonjs'
 import json from 'rollup-plugin-json'
@@ -12,6 +13,11 @@ import History from '../../packages/slate-history/package.json'
 import Hyperscript from '../../packages/slate-hyperscript/package.json'
 import DOM from '../../packages/slate-dom/package.json'
 import React from '../../packages/slate-react/package.json'
+
+const slateRequire = createRequire(
+  require.resolve('../../packages/slate/package.json')
+)
+const slugidEntry = slateRequire.resolve('slugid')
 
 function getPkgName(name) {
   if (name.indexOf('@') === -1) return name
@@ -67,6 +73,7 @@ function configure(pkg, env, target) {
       namedExports: {
         'react-dom': ['findDOMNode'],
         'react-dom/server': ['renderToStaticMarkup'],
+        [slugidEntry]: ['nice'],
       },
     }),
 

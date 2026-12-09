@@ -42,6 +42,7 @@ import { NodeInsertNodesOptions } from './transforms/node'
 export interface BaseEditor {
   // Core state.
 
+  id?: string
   children: Descendant[]
   selection: Selection
   operations: Operation[]
