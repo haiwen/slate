@@ -468,8 +468,14 @@ const isInsideInline = (editor: Editor) =>
     match: node => Element.isElement(node) && Editor.isInline(editor, node),
   })
 
+const omitId = <T extends { id?: string }>(props: T): Omit<T, 'id'> => {
+  const { id, ...rest } = props
+  void id
+  return rest
+}
+
 const insertLinesInsideInline = (editor: Editor, lines: string[]) => {
-  const marks = Editor.marks(editor) ?? {}
+  const marks = omitId(Editor.marks(editor) ?? {})
   const middle = lines.slice(1, -1)
 
   editor.insertText(lines[0])
@@ -477,17 +483,18 @@ const insertLinesInsideInline = (editor: Editor, lines: string[]) => {
 
   if (middle.length && editor.selection) {
     const { anchor } = editor.selection
-    const [[{ children, ...blockProps }, blockPath]] = Editor.nodes(editor, {
+    const [[{ children, ...rawBlockProps }, blockPath]] = Editor.nodes(editor, {
       at: anchor,
       match: node => Element.isElement(node) && Editor.isBlock(editor, node),
       mode: 'lowest',
     })
+    const blockProps = omitId(rawBlockProps)
     const inlines = Array.from(
       Editor.nodes(editor, {
         at: anchor,
         match: node => Element.isElement(node) && Editor.isInline(editor, node),
       }),
-      ([{ children, ...inlineProps }]) => inlineProps
+      ([{ children, ...inlineProps }]) => omitId(inlineProps)
     )
     const wrap = (line: string) =>
       inlines.reduceRight<Descendant>(
@@ -523,8 +530,9 @@ const getPlainTextFragment = (editor: Editor, lines: string[]) => {
     return null
   }
 
-  const [{ children, ...blockProps }] = entry
-  const marks = Editor.marks(editor) ?? {}
+  const [{ children, ...rawBlockProps }] = entry
+  const blockProps = omitId(rawBlockProps)
+  const marks = omitId(Editor.marks(editor) ?? {})
 
   return lines.map(line => ({
     ...blockProps,
