@@ -49,6 +49,6 @@
     "access": "public"
   },
   "dependencies": {
-    "slugid": "^3.2.0"
+    "slugid": "^5.0.1"
   }
 }
